@@ -15,4 +15,11 @@
 - 카메라 혹은 앨범에서 본인의 옷도 함께 노트에 정리할 수 있는 기능
 
 
+> 참고자료
+
+- [[UIActivityViewController] 우리 앱에 "공유하기" 기능 (Share Sheet) 구현하는 방법](https://mini-min-dev.tistory.com/300)
+- [[Share Extension] 다른 앱의 "공유하기" 버튼에 우리 앱을 설정하고 싶다면? (feat. NSExtensionActivationRule)](https://mini-min-dev.tistory.com/297)
+- [Coordinator Pattern](https://zeddios.medium.com/coordinator-pattern-bf4a1bc46930)
+- [Github Action](https://somaz.tistory.com/213)
+- [[CI/CD] Github Actions 를 이용한 xcode build & test 자동화](https://sujinnaljin.medium.com/ci-cd-github-actions-%EB%A5%BC-%EC%9D%B4%EC%9A%A9%ED%95%9C-xcode-build-test-%EC%9E%90%EB%8F%99%ED%99%94-73b90a3dcc65)
 
