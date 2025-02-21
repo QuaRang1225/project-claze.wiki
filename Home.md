@@ -19,6 +19,18 @@
 - CoreML,CreateML을 활용해 의류 데이터셋 학습
 - [사용 데이터셋](https://www.aihub.or.kr/aihubdata/data/view.do?currMenu=115&topMenu=100&aihubDataSe=realm&dataSetSn=51)
 
+
+### Shared Extension
+- 타 앱에서 "공유하기" 버튼을 터치했을 때, 우리의 앱과 쉽게 상호작용할 수 있도록 만드는 기능이 바로 **Share Extension**
+- 버튼을 터치했을 떄 밑에서 나오는 bottom sheet modal을 `share sheet`라고 함
+- 기본적으로 shared extension을 추가하면 어떤 콘텐츠를 내부 앱으로 전달할지 설정하는 [NSExtensionActivationRule](https://developer.apple.com/documentation/bundleresources/information_property_list/nsextension/nsextensionattributes/nsextensionactivationrule)지정이 필요함(ex:링크, 이미지, 파일 등)
+   - [NSExtensionActivationSupportsText](https://developer.apple.com/documentation/bundleresources/information_property_list/nsextension/nsextensionattributes/nsextensionactivationrule/nsextensionactivationsupportstext) : 텍스트에 대한 공유를 지원할지, 말지를 Boolean 값으로 지정한다.
+   - [NSExtensionActivationSupportsImageWithMaxCount](https://developer.apple.com/documentation/bundleresources/information_property_list/nsextension/nsextensionattributes/nsextensionactivationrule/nsextensionactivationsupportsimagewithmaxcount) : 이미지 공유를 지원, 최대 이미지를 몇 개 지원할지 Int 값으로 지정한다.
+   - [NSExtensionActivationSupportsMovieWithMaxCount](https://developer.apple.com/documentation/bundleresources/information_property_list/nsextension/nsextensionattributes/nsextensionactivationrule/nsextensionactivationsupportsmoviewithmaxcount) : 동영상 공유를 지원, 최대 동영상 개수를 Int 값으로 지정한다.
+   - [NSExtensionActivationSupportsFileWithMaxCount](https://developer.apple.com/documentation/bundleresources/information_property_list/nsextension/nsextensionattributes/nsextensionactivationrule/nsextensionactivationsupportsfilewithmaxcount) : 파일 공유를 지원, 최대 파일 지원 개수를 Int 값으로 지정한다.
+NSExtensionActivationSupportsFileTypeIdentifiers : 특정 파일 형식을 String 타입으로 지정해, Array 형으로 묶어서 지정한다.
+   - [NSExtensionActivationSupportsWebURLWithMaxCount](https://developer.apple.com/documentation/bundleresources/information_property_list/nsextension/nsextensionattributes/nsextensionactivationrule/nsextensionactivationsupportsweburlwithmaxcount) : HTTP URL 주소를 지원, 최대 지원 가능한 URL의 개수를 Int 값으로 지정한다.
+
 > 참고자료
 
 - [[UIActivityViewController] 우리 앱에 "공유하기" 기능 (Share Sheet) 구현하는 방법](https://mini-min-dev.tistory.com/300)
