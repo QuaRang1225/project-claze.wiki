@@ -15,6 +15,10 @@
 - 카메라 혹은 앨범에서 본인의 옷도 함께 노트에 정리할 수 있는 기능
 
 
+### AI
+- CoreML,CreateML을 활용해 의류 데이터셋 학습
+- [사용 데이터셋](https://www.aihub.or.kr/aihubdata/data/view.do?currMenu=115&topMenu=100&aihubDataSe=realm&dataSetSn=51)
+
 > 참고자료
 
 - [[UIActivityViewController] 우리 앱에 "공유하기" 기능 (Share Sheet) 구현하는 방법](https://mini-min-dev.tistory.com/300)
